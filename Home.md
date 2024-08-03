@@ -6,6 +6,14 @@
   </a>
 </p>
 
-<p align="center">
-  TODO
+<p align='center'>
+Welcome to the HumanED Exoskeleton Team Wiki!
+</p>
+
+<p align='left'>
+  <h1> Version 1 </h1>
+  Version 1 of the exoskeleton is ...
+
+  <h3> Kinematic Diagram </h3>
+  Insert Kinematic diagram
 </p>
