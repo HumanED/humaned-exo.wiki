@@ -5,11 +5,3 @@
 <p align="center">
   Welcome to the HumanED Exoskeleton Team Wiki! This contains (almost) everything you need to know ... and will be updated regularly.
 </p>
-
-## Version 1
-
-Version 1 of the exoskeleton features...
-
-### Kinematic Diagram
-
-Insert Kinematic diagram here
