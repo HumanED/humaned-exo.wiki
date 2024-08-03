@@ -18,7 +18,7 @@
    sudo systemctl status xrdp
    ```
 
-   If it is not running, use the following command to start it:
+   **If it is not running**, use the following command to start it:
 
    ```bash
    sudo systemctl start xrdp
