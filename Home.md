@@ -1,19 +1,15 @@
-
 <p align="center">
-  <a>
-    <img src="https://github.com/user-attachments/assets/f1ed25be-db01-4fe2-ab1f-ccc6f8aaf2f5" alt="HumanED logo" height="181">
-    <h1 align="center">HumanED Exoskeleton Team Wiki</h1>
-  </a>
+  <img src="https://github.com/user-attachments/assets/f1ed25be-db01-4fe2-ab1f-ccc6f8aaf2f5" alt="HumanED logo" height="181">
+</p>
+<h1 align="center" style="text-align: center;">HumanED Exoskeleton Team Wiki</h1>
+<p align="center">
+  Welcome to the HumanED Exoskeleton Team Wiki! This contains (almost) everything you need to know ... and will be updated regularly.
 </p>
 
-<p align='center'>
-Welcome to the HumanED Exoskeleton Team Wiki!
-</p>
+## Version 1
 
-<p align='left'>
-  <h1> Version 1 </h1>
-  Version 1 of the exoskeleton is ...
+Version 1 of the exoskeleton features...
 
-  <h3> Kinematic Diagram </h3>
-  Insert Kinematic diagram
-</p>
+### Kinematic Diagram
+
+Insert Kinematic diagram here
