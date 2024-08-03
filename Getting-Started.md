@@ -36,5 +36,8 @@
   <img src="https://github.com/user-attachments/assets/fcad40d6-41f6-4594-b11c-c8d9de7fa9ec" height="400">
 </p>
 
+## Useful Resources
+* git clone using SSH - https://phoenixnap.com/kb/git-clone-ssh
+
 ## References
 [1] - https://www.youtube.com/watch?v=T8ZOZZKsb_c
