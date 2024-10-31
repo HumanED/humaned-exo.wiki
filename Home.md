@@ -3,5 +3,5 @@
 </p>
 <h1 align="center" style="text-align: center;">HumanED Exoskeleton Team Wiki</h1>
 <p align="center">
-  Welcome to the HumanED Exoskeleton Team Wiki! This contains (almost) everything you need to know ... and will be updated regularly.
+  Welcome to the HumanED Exoskeleton Team Wiki! The project documentation has been moved to our Notion page.
 </p>
